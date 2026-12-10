@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Job</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Add Job / Internship</h1>
+
+    <form id="addJobForm">
+
+        <input type="text" id="jobTitle"
+               placeholder="Job Title" required>
+
+        <input type="text" id="company"
+               placeholder="Company Name" required>
+
+        <textarea id="description"
+                  placeholder="Job Description" required></textarea>
+
+        <select id="jobType" required>
+            <option value="">Select Type</option>
+            <option value="Job">Job</option>
+            <option value="Internship">Internship</option>
+        </select>
+
+        <input type="text" id="location"
+               placeholder="Location" required>
+
+        <label>Application Deadline:</label>
+        <input type="date" id="deadline" required>
+
+        <button type="submit">Post Job</button>
+
+    </form>
+
+    <p id="jobMessage"></p>
+
+    <a href="admin-dashboard.html">Back to Dashboard</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

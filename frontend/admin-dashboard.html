@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Admin Dashboard</h1>
+    <h2>Welcome, Admin!</h2>
+
+    <div class="dashboard-menu">
+        <button onclick="window.location.href='add-job.html'">
+            Add Jobs
+        </button>
+
+        <button onclick="window.location.href='view-applicants.html'">
+            View Applicants
+        </button>
+
+        <button onclick="window.location.href='add-placed-student.html'">
+            Add Placed Students
+        </button>
+
+        <button onclick="logoutAdmin()">Logout</button>
+    </div>
+</div>
+
+<script>
+    if (!localStorage.getItem("admin")) {
+        window.location.href = "admin-login.html";
+    }
+
+    function logoutAdmin() {
+        localStorage.removeItem("admin");
+        window.location.href = "admin-login.html";
+    }
+</script>
+
+</body>
+</html>

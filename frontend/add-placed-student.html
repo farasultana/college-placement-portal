@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Placed Student</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Add Placed Student</h1>
+
+    <form id="placedStudentForm">
+
+        <input
+            type="text"
+            id="studentName"
+            placeholder="Student Name"
+            required
+        >
+
+        <input
+            type="text"
+            id="rollNumber"
+            placeholder="Roll Number"
+            required
+        >
+
+        <input
+            type="text"
+            id="placedCompany"
+            placeholder="Company Name"
+            required
+        >
+
+        <input
+            type="text"
+            id="package"
+            placeholder="Package (e.g. 8 LPA)"
+            required
+        >
+
+        <input
+            type="number"
+            id="placementYear"
+            placeholder="Placement Year"
+            min="2000"
+            max="2155"
+            required
+        >
+
+        <button type="submit">Add Student</button>
+
+    </form>
+
+    <br>
+    <a href="admin-dashboard.html">Back to Dashboard</a>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

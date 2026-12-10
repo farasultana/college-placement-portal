@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard | College Placement Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>College Placement Portal</h1>
+
+        <div class="dashboard-header">
+            <h2 id="welcome">Welcome, Student</h2>
+            <p>Manage your placement activities from here.</p>
+        </div>
+
+        <div class="dashboard-menu">
+
+            <div class="dashboard-card">
+                <h3>Available Jobs</h3>
+                <p>Explore the latest job and internship opportunities.</p>
+                <button onclick="window.location.href='jobs.html'">
+                    View Jobs
+                </button>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>My Applications</h3>
+                <p>View the companies you have applied to.</p>
+                <button onclick="window.location.href='my-applications.html'">
+                    My Applications
+                </button>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>Placed Students</h3>
+                <p>Explore placement records of students.</p>
+                <button onclick="window.location.href='placed-students.html'">
+                    View Placements
+                </button>
+            </div>
+
+        </div>
+
+        <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+
+    <script>
+        const student = JSON.parse(localStorage.getItem("student"));
+
+        if (!student) {
+            window.location.href = "index.html";
+        } else {
+            document.getElementById("welcome").textContent =
+                "Welcome, " + student.name;
+        }
+
+        function logout() {
+            localStorage.removeItem("student");
+            window.location.href = "index.html";
+        }
+    </script>
+
+</body>
+</html>

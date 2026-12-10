@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-container">
+    <h1>Student Registration</h1>
+    <p>Create your placement portal account</p>
+
+    <form id="registerForm">
+
+        <input type="text" id="name"
+            placeholder="Full Name" required>
+
+        <input type="text" id="rollNumber"
+            placeholder="University Roll Number" required>
+
+        <input type="email" id="email"
+            placeholder="University Email (@uohyd.ac.in)" required>
+
+        <input type="password" id="password"
+            placeholder="Create Password" required>
+
+        <input type="password" id="confirmPassword"
+            placeholder="Confirm Password" required>
+
+        <button type="submit">Register</button>
+
+    </form>
+
+    <p>Already registered?
+        <a href="index.html">Login</a>
+    </p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
